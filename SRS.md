@@ -251,6 +251,7 @@ Priority: **M** must, **S** should, **C** could.
 | FR-SPL-7 | The system shall show the song's key (with the runner-up) and tempo. | S | Verified: key right on 8 of 9 test sounds, tempo exact on 3 of 6 (rest half or double) |
 | FR-SPL-8 | The system shall offer **See the piano as falling notes**: read the piano stem with the piano model and open it in Practice, with the isolated piano as the song's sound; the button shall be hidden when there is no piano stem. | S | Built: 30 s test gave 460 notes |
 | FR-SPL-9 | The system shall refuse to split when the helper is not set up and say what to run. | M | Built |
+| FR-SPL-10 | The system shall split a four-part choir recording into soprano, alto, tenor and bass (one track per section), with every part at least 6 dB SDR, at least 85% pitch accuracy against the true line and swapped with a neighbour under 5% of the time. | C | **Not met, not built into the app.** The only public blind SATB model (SepACap) scored SDR -1.6 / -7.5 / -4.8 / -1.1 dB (S/A/T/B) on 9 Choral Singing Dataset mixes and +0.6 / -15.8 / -14.1 / -4.9 dB on 14 Cantoria quartet mixes, with alto and tenor pitch 7% and 13% right; pitch-guided masking with the true pitch handed to it reached about +5 / +4 / +4 / +2 dB. See `repo-research.md` and `falling-note-proto/eval/README.md` |
 
 ### 4.9 Not built yet (FR-PLN)
 
