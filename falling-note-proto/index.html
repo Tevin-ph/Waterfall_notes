@@ -1538,7 +1538,7 @@ async function sheetScore(notes) {
   }
   const beats = S.beats === 2 || S.beats === 3 || S.beats === 4 ? S.beats : 4;
   const score = (await import("./musicxml.js")).buildScore(notes, { bpm, off, beats, title: song.name });
-  return { score, bpm, how };
+  return { score, bpm: score ? score.bpm : bpm, how: how + (score && score.written ? ", then doubled so the fast notes each get their own place" : "") };
 }
 async function showSheet(page) {
   const msg = $("shMsg"), host = $("shHost"), notes = sheetNotes();
